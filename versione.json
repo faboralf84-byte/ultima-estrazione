@@ -1,7 +1,7 @@
 {
- "codice": 10,
- "nome": "1.9",
- "file": "app/ultima-estrazione-1.9.apk",
- "sha256": "2d054cbe9b38846459f82a890fe2e6e0660cbe59409eec302bd51e7b1e98aa24",
- "novita": "Distruzioni Integrali alla massima qualità, crolli più realistici senza pezzi sospesi, macerie lontane molto più fluide, audio fermo quando esci dall'app"
+ "codice": 11,
+ "nome": "1.9.1",
+ "file": "app/ultima-estrazione-1.9.1.apk",
+ "sha256": "a7fc8ff90f3ab8f41d58f414e65c9e9fdf4281d403b9bf1ef70a5a9fe778ad0f",
+ "novita": "Risorse e munizioni infinite di nuovo attivabili su PC, anche a partita in corso dal menu di pausa"
 }
