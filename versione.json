@@ -1,7 +1,7 @@
 {
- "codice": 11,
- "nome": "1.9.1",
- "file": "app/ultima-estrazione-1.9.1.apk",
- "sha256": "a7fc8ff90f3ab8f41d58f414e65c9e9fdf4281d403b9bf1ef70a5a9fe778ad0f",
- "novita": "Risorse e munizioni infinite di nuovo attivabili su PC, anche a partita in corso dal menu di pausa"
+ "codice": 12,
+ "nome": "1.10",
+ "file": "app/ultima-estrazione-1.10.apk",
+ "sha256": "b5652187624ef4a769d098ddb67a3b83f3e1eaaaa82e0f83f1823a98cc5f4a8a",
+ "novita": "Grattacieli di vetro e uffici rifatti con riflessi veri della città, strade bagnate con pozzanghere, nuovi lampioni"
 }
