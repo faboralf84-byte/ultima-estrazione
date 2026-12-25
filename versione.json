@@ -1,7 +1,7 @@
 {
- "codice": 9,
- "nome": "1.8",
- "file": "app/ultima-estrazione-1.8.apk",
- "sha256": "c119a4b30e2d96e2361ae45dd729939793182ce4b241eb800ceb12a20d9c4514",
- "novita": "Menu tutto nuovo, colonna sonora, qualità Massima e crolli ancora più fluidi."
+ "codice": 10,
+ "nome": "1.9",
+ "file": "app/ultima-estrazione-1.9.apk",
+ "sha256": "2d054cbe9b38846459f82a890fe2e6e0660cbe59409eec302bd51e7b1e98aa24",
+ "novita": "Distruzioni Integrali alla massima qualità, crolli più realistici senza pezzi sospesi, macerie lontane molto più fluide, audio fermo quando esci dall'app"
 }
