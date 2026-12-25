@@ -1,7 +1,7 @@
 {
- "codice": 8,
- "nome": "1.7",
- "file": "app/ultima-estrazione-1.7.apk",
- "sha256": "d1b9db82c8be535dd7aa871521f1978813970499b0d2447e334560ea81ab185d",
- "novita": "Modalità esplorazione senza nemici, crolli molto più fluidi."
+ "codice": 9,
+ "nome": "1.8",
+ "file": "app/ultima-estrazione-1.8.apk",
+ "sha256": "c119a4b30e2d96e2361ae45dd729939793182ce4b241eb800ceb12a20d9c4514",
+ "novita": "Menu tutto nuovo, colonna sonora, qualità Massima e crolli ancora più fluidi."
 }
