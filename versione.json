@@ -1,7 +1,7 @@
 {
- "codice": 15,
- "nome": "1.12.1",
- "file": "app/ultima-estrazione-1.12.1.apk",
- "sha256": "9432b390c5e3c0db88064852b17daa1ccdbe56ed1510910ab9663f887cc86688",
- "novita": "Corretti i puntini gialli che comparivano muovendo la visuale"
+ "codice": 16,
+ "nome": "1.13",
+ "file": "app/ultima-estrazione-1.13.apk",
+ "sha256": "8cb199b36474d2d62673b0dc2b95f5cb90fa142621a44fb68660ee9da88cfb75",
+ "novita": "Nove veicoli nuovi realistici e distruttibili, asfalto e segnaletica rifatti, strisce pulite anche in lontananza e nel mirino"
 }
