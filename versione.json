@@ -1,7 +1,7 @@
 {
- "codice": 12,
- "nome": "1.10",
- "file": "app/ultima-estrazione-1.10.apk",
- "sha256": "b5652187624ef4a769d098ddb67a3b83f3e1eaaaa82e0f83f1823a98cc5f4a8a",
- "novita": "Grattacieli di vetro e uffici rifatti con riflessi veri della città, strade bagnate con pozzanghere, nuovi lampioni"
+ "codice": 13,
+ "nome": "1.11",
+ "file": "app/ultima-estrazione-1.11.apk",
+ "sha256": "2a9d6834a27d17a73c91309e8ed0c5415b9c6059b92bd9a8fda01c419cc5f2ec",
+ "novita": "Nuovi modelli per RPG, lanciagranate M32 e Vector, con braccia e ricariche animate in prima persona. Rimosse le altre armi"
 }
