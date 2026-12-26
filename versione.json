@@ -1,7 +1,7 @@
 {
- "codice": 16,
- "nome": "1.13",
- "file": "app/ultima-estrazione-1.13.apk",
- "sha256": "8cb199b36474d2d62673b0dc2b95f5cb90fa142621a44fb68660ee9da88cfb75",
- "novita": "Nove veicoli nuovi realistici e distruttibili, asfalto e segnaletica rifatti, strisce pulite anche in lontananza e nel mirino"
+ "codice": 17,
+ "nome": "1.13.1",
+ "file": "app/ultima-estrazione-1.13.1.apk",
+ "sha256": "5e43829ba4082ce66b0d7e0463ff0ed661db9d70a69fa9f4eba381d55c98806f",
+ "novita": "Menu rifatti per il controller: ci si muove con levetta o croce, B torna indietro, LB e RB cambiano scheda"
 }
