@@ -1,7 +1,7 @@
 {
- "codice": 14,
- "nome": "1.12",
- "file": "app/ultima-estrazione-1.12.apk",
- "sha256": "27e359c5ca2e819988ae2b4874de4c74697c2e219126109159b41dfb6ac73886",
- "novita": "Alberi, prati e siepi nuovi. Colpo corpo a corpo e ingresso dalle finestre. Crolli piu fluidi, nemici piu realistici, HUD regolabile, 90 fps e nuovo suono del jetpack"
+ "codice": 15,
+ "nome": "1.12.1",
+ "file": "app/ultima-estrazione-1.12.1.apk",
+ "sha256": "9432b390c5e3c0db88064852b17daa1ccdbe56ed1510910ab9663f887cc86688",
+ "novita": "Corretti i puntini gialli che comparivano muovendo la visuale"
 }
