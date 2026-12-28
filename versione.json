@@ -1,7 +1,7 @@
 {
- "codice": 18,
- "nome": "1.13.2",
- "file": "app/ultima-estrazione-1.13.2.apk",
- "sha256": "62752165bbc6da116bf0a61247d2279c39e375527da977379e68bc625e659bef",
- "novita": "Torna il pulsante Schermo intero, in alto a destra nel menu, anche nell'app e col controller"
+ "codice": 19,
+ "nome": "1.14",
+ "file": "app/ultima-estrazione-1.14.apk",
+ "sha256": "410cb547b072f22c606e08aecb828b41dd8f523af21869efe5cf9dc30dfdb981",
+ "novita": "Nuovo contatore della memoria video (Impostazioni, accanto a Mostra fps)."
 }
