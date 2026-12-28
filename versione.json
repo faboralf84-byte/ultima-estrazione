@@ -1,7 +1,7 @@
 {
- "codice": 21,
- "nome": "1.16",
- "file": "app/ultima-estrazione-1.16.apk",
- "sha256": "6589f6b10ce8c8832646a12d2efdf82b56d8b4e86fea09487537f1b9eb5502b6",
- "novita": "Modalita test: tutte le armi, immunita e jetpack infinito (Nuova partita o menu di pausa)."
+ "codice": 22,
+ "nome": "1.17",
+ "file": "app/ultima-estrazione-1.17.apk",
+ "sha256": "99dc6027467298c290d2fee7a4239861064b051fa86a6ad1fd78a04923d584df",
+ "novita": "Palazzine rifatte: spigoli smussati, finestre con davanzali e cornici, intonaco e vetri più realistici, condizionatori e panni ridisegnati"
 }
