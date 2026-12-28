@@ -1,7 +1,7 @@
 {
- "codice": 24,
- "nome": "1.19",
- "file": "app/ultima-estrazione-1.19.apk",
- "sha256": "bed38d5a1413d47c6aafd3fada07c8120f82e2f86275128b669b3c6b6fb7d3af",
- "novita": "Texture originali dei modelli, attivabili anche su telefono. Corretti una partenza sotto il terreno e una linea nei riflessi della strada"
+ "codice": 25,
+ "nome": "1.20",
+ "file": "app/ultima-estrazione-1.20.apk",
+ "sha256": "4c27433491e1298de19f6dc332e51990b616b0a190ec6baf8e12fe62a876b682",
+ "novita": "Generazione fotogrammi x2 nelle impostazioni Fluidità"
 }
