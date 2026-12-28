@@ -1,7 +1,7 @@
 {
- "codice": 20,
- "nome": "1.15",
- "file": "app/ultima-estrazione-1.15.apk",
- "sha256": "1062a3665e4cec3d8f7d17580115b86478437c9f05951d98cfdc19c9ea4279d8",
- "novita": "Movimento alla Battlefield: passo piu realistico, accelerazioni e frenate con peso, scivolata (accovacciati mentre corri)."
+ "codice": 21,
+ "nome": "1.16",
+ "file": "app/ultima-estrazione-1.16.apk",
+ "sha256": "6589f6b10ce8c8832646a12d2efdf82b56d8b4e86fea09487537f1b9eb5502b6",
+ "novita": "Modalita test: tutte le armi, immunita e jetpack infinito (Nuova partita o menu di pausa)."
 }
