@@ -1,7 +1,7 @@
 {
- "codice": 22,
- "nome": "1.17",
- "file": "app/ultima-estrazione-1.17.apk",
- "sha256": "99dc6027467298c290d2fee7a4239861064b051fa86a6ad1fd78a04923d584df",
- "novita": "Palazzine rifatte: spigoli smussati, finestre con davanzali e cornici, intonaco e vetri più realistici, condizionatori e panni ridisegnati"
+ "codice": 23,
+ "nome": "1.18",
+ "file": "app/ultima-estrazione-1.18.apk",
+ "sha256": "0a618dba665e82bf277a5a181126c7509381b4d018983c5e1e5c739505589487",
+ "novita": "Nuova grafica: cielo di tempesta, raggi di sole, colonne di fumo e incendi, asfalto bagnato con pozze e detriti, lampioni accesi, tegole e parabole"
 }
