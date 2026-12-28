@@ -1,7 +1,7 @@
 {
- "codice": 23,
- "nome": "1.18",
- "file": "app/ultima-estrazione-1.18.apk",
- "sha256": "0a618dba665e82bf277a5a181126c7509381b4d018983c5e1e5c739505589487",
- "novita": "Nuova grafica: cielo di tempesta, raggi di sole, colonne di fumo e incendi, asfalto bagnato con pozze e detriti, lampioni accesi, tegole e parabole"
+ "codice": 24,
+ "nome": "1.19",
+ "file": "app/ultima-estrazione-1.19.apk",
+ "sha256": "bed38d5a1413d47c6aafd3fada07c8120f82e2f86275128b669b3c6b6fb7d3af",
+ "novita": "Texture originali dei modelli, attivabili anche su telefono. Corretti una partenza sotto il terreno e una linea nei riflessi della strada"
 }
